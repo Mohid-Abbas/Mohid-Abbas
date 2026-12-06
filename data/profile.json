@@ -176,52 +176,8 @@
    "url": "https://github.com/Mohid-Abbas/RealTime-Gesture-Controlled-AR-Engine"
   }
  ],
- "total": 9792,
+ "total": 9804,
  "weeks": [
-  [
-   {
-    "count": 0,
-    "date": "2025-11-30",
-    "level": 0,
-    "weekday": 0
-   },
-   {
-    "count": 0,
-    "date": "2025-12-01",
-    "level": 0,
-    "weekday": 1
-   },
-   {
-    "count": 0,
-    "date": "2025-12-02",
-    "level": 0,
-    "weekday": 2
-   },
-   {
-    "count": 0,
-    "date": "2025-12-03",
-    "level": 0,
-    "weekday": 3
-   },
-   {
-    "count": 0,
-    "date": "2025-12-04",
-    "level": 0,
-    "weekday": 4
-   },
-   {
-    "count": 0,
-    "date": "2025-12-05",
-    "level": 0,
-    "weekday": 5
-   },
-   {
-    "count": 0,
-    "date": "2025-12-06",
-    "level": 0,
-    "weekday": 6
-   }
-  ],
   [
    {
     "count": 0,
@@ -2508,6 +2464,14 @@
     "date": "2026-12-05",
     "level": 1,
     "weekday": 6
+   }
+  ],
+  [
+   {
+    "count": 12,
+    "date": "2026-12-06",
+    "level": 1,
+    "weekday": 0
    }
   ]
  ]
