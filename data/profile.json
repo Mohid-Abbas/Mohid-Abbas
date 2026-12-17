@@ -4,15 +4,15 @@
   "Batchfile": 875,
   "C": 2248491,
   "C++": 11834181,
-  "CSS": 168449,
+  "CSS": 211062,
   "Dockerfile": 841,
   "Gnuplot": 671,
-  "HTML": 871005,
-  "JavaScript": 479615,
+  "HTML": 912060,
+  "JavaScript": 1360684,
   "Jupyter Notebook": 745,
   "Makefile": 30583,
   "Perl": 5419,
-  "PowerShell": 819,
+  "PowerShell": 5529,
   "Python": 610951,
   "Shell": 5045,
   "TeX": 33253,
@@ -76,6 +76,15 @@
   }
  ],
  "recent": [
+  {
+   "description": "",
+   "forks": 0,
+   "language": "JavaScript",
+   "name": "MadniWoodenLegacy",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/Mohid-Abbas/MadniWoodenLegacy"
+  },
   {
    "description": "FedZT-Edge is a federated, Zero-Trust intrusion detection framework for resource-constrained edge networks, combining collaborative learning, adaptive security policies, cryptographic protection, and WebAssembly-inspired execution evaluation.",
    "forks": 1,
@@ -165,18 +174,9 @@
    "stars": 0,
    "topics": [],
    "url": "https://github.com/Mohid-Abbas/POSIX-Pulse-Pipeline"
-  },
-  {
-   "description": "Real-time gesture-controlled AR engine using MediaPipe and OpenCV for professional face transformation and cinematic energy effects.",
-   "forks": 0,
-   "language": "Python",
-   "name": "RealTime-Gesture-Controlled-AR-Engine",
-   "stars": 0,
-   "topics": [],
-   "url": "https://github.com/Mohid-Abbas/RealTime-Gesture-Controlled-AR-Engine"
   }
  ],
- "total": 9992,
+ "total": 10001,
  "weeks": [
   [
    {
@@ -2492,7 +2492,7 @@
     "weekday": 3
    },
    {
-    "count": 11,
+    "count": 20,
     "date": "2026-12-17",
     "level": 1,
     "weekday": 4
