@@ -77,6 +77,15 @@
  ],
  "recent": [
   {
+   "description": "LangGraph-powered reasoning engine, LangChain integration, and a containerized FastAPI backend. Includes automated data ingestion via n8n and scalable ChromaDB vector storage.",
+   "forks": 0,
+   "language": "Python",
+   "name": "rag-document-assistant",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/Mohid-Abbas/rag-document-assistant"
+  },
+  {
    "description": "",
    "forks": 0,
    "language": "JavaScript",
@@ -165,18 +174,9 @@
    "stars": 0,
    "topics": [],
    "url": "https://github.com/Mohid-Abbas/classora-lms"
-  },
-  {
-   "description": "A high-concurrency C/C++ engine mimicking a digital metabolism. Data flows like a \"pulse\" through a 4-stage architecture using POSIX threads as \"neural pathways\" and IPC (Shared Memory, FIFOs) as \"synaptic gaps.\" Delivers high-speed parallel aggregation of CSV datasets via robust Linux system primitives.",
-   "forks": 0,
-   "language": "C",
-   "name": "POSIX-Pulse-Pipeline",
-   "stars": 0,
-   "topics": [],
-   "url": "https://github.com/Mohid-Abbas/POSIX-Pulse-Pipeline"
   }
  ],
- "total": 11103,
+ "total": 11105,
  "weeks": [
   [
    {
@@ -2498,7 +2498,7 @@
     "weekday": 4
    },
    {
-    "count": 106,
+    "count": 108,
     "date": "2026-12-18",
     "level": 2,
     "weekday": 5
