@@ -20,7 +20,7 @@
 
 ## Activity
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg?v=39f82298"><source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg?v=10ca0f7c"><img alt="11105 contributions in the last year, 338 active days" src="assets/generated/activity-dark.svg?v=39f82298" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg?v=dff13d59"><source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg?v=00149962"><img alt="11105 contributions in the last year, 338 active days" src="assets/generated/activity-dark.svg?v=dff13d59" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/languages-dark.svg?v=0932c099"><source media="(prefers-color-scheme: light)" srcset="assets/generated/languages-light.svg?v=bac6c8dc"><img alt="Top languages by code size" src="assets/generated/languages-dark.svg?v=0932c099" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/months-dark.svg?v=0290d7d3"><source media="(prefers-color-scheme: light)" srcset="assets/generated/months-light.svg?v=ff92a0f8"><img alt="Contributions by month, last 12 months" src="assets/generated/months-dark.svg?v=0290d7d3" width="49%"></picture></p>
 
