@@ -1,21 +1,22 @@
 {
  "demo": false,
  "languages": {
-  "Batchfile": 875,
+  "Batchfile": 1808,
+  "BibTeX Style": 397457,
   "C": 2248491,
-  "C++": 11834181,
+  "C++": 9002134,
   "CSS": 168449,
   "Dockerfile": 906,
   "Gnuplot": 671,
   "HTML": 871005,
   "JavaScript": 524962,
   "Jupyter Notebook": 23078,
-  "Makefile": 31420,
+  "Makefile": 31075,
   "Perl": 5419,
-  "PowerShell": 819,
-  "Python": 888451,
-  "Shell": 5045,
-  "TeX": 79198,
+  "PowerShell": 2172,
+  "Python": 1154343,
+  "Shell": 5107,
+  "TeX": 472702,
   "TypeScript": 11009
  },
  "login": "Mohid-Abbas",
@@ -77,6 +78,24 @@
  ],
  "recent": [
   {
+   "description": "Cisco Packet Tracer model of two university campuses and a data centre with OSPF, RIP redistribution, VLSM, DHCP and NAT.",
+   "forks": 0,
+   "language": null,
+   "name": "horizon-campus-network",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/Mohid-Abbas/horizon-campus-network"
+  },
+  {
+   "description": "FedZT-Edge is a federated, Zero-Trust intrusion detection framework for resource-constrained edge networks, combining collaborative learning, adaptive security policies, cryptographic protection, and WebAssembly-inspired execution evaluation.",
+   "forks": 1,
+   "language": "TeX",
+   "name": "FedZT-Edge--Federated-Zero-Trust-WebAssembly-Based-Intrusion-Detection-for-Constrained-Edge-Networks",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/Mohid-Abbas/FedZT-Edge--Federated-Zero-Trust-WebAssembly-Based-Intrusion-Detection-for-Constrained-Edge-Networks"
+  },
+  {
    "description": "Synapse is a context-aware wearable AI companion. It features an ESP32-based locket for gesture control and audio input, paired with a processing hub (Laptop/Raspberry Pi) for real-time speech-to-text, summarization, and smart scheduling.",
    "forks": 0,
    "language": "Python",
@@ -97,7 +116,7 @@
   {
    "description": "C++ demonstrations of POSIX process creation, pipe communication and concurrent bank transactions using pthreads, mutexes and semaphores.",
    "forks": 0,
-   "language": "Makefile",
+   "language": "C++",
    "name": "posix-ipc-and-threads",
    "stars": 0,
    "topics": [],
@@ -131,24 +150,6 @@
    "url": "https://github.com/Mohid-Abbas/ros2-maze-benchmarks"
   },
   {
-   "description": "FedZT-Edge is a federated, Zero-Trust intrusion detection framework for resource-constrained edge networks, combining collaborative learning, adaptive security policies, cryptographic protection, and WebAssembly-inspired execution evaluation.",
-   "forks": 1,
-   "language": "TeX",
-   "name": "FedZT-Edge--Federated-Zero-Trust-WebAssembly-Based-Intrusion-Detection-for-Constrained-Edge-Networks",
-   "stars": 0,
-   "topics": [],
-   "url": "https://github.com/Mohid-Abbas/FedZT-Edge--Federated-Zero-Trust-WebAssembly-Based-Intrusion-Detection-for-Constrained-Edge-Networks"
-  },
-  {
-   "description": "Cisco Packet Tracer model of two university campuses and a data centre with OSPF, RIP redistribution, VLSM, DHCP and NAT.",
-   "forks": 0,
-   "language": null,
-   "name": "horizon-campus-network",
-   "stars": 0,
-   "topics": [],
-   "url": "https://github.com/Mohid-Abbas/horizon-campus-network"
-  },
-  {
    "description": "End-to-end ML pipeline for Remaining Useful Life (RUL) prediction on NASA C-MAPSS turbofan engine data. Ingests raw sensor readings, applies MinMax scaling and temporal windowing, trains XGBoost with TimeSeriesSplit validation, serving predictions via FastAPI REST API to a Streamlit dashboard. Containerized with Docker Compose for cloud deployment.",
    "forks": 0,
    "language": "Python",
@@ -176,52 +177,8 @@
    "url": "https://github.com/Mohid-Abbas/medidash-autonomous-vehicle"
   }
  ],
- "total": 11114,
+ "total": 11196,
  "weeks": [
-  [
-   {
-    "count": 0,
-    "date": "2025-12-14",
-    "level": 0,
-    "weekday": 0
-   },
-   {
-    "count": 0,
-    "date": "2025-12-15",
-    "level": 0,
-    "weekday": 1
-   },
-   {
-    "count": 0,
-    "date": "2025-12-16",
-    "level": 0,
-    "weekday": 2
-   },
-   {
-    "count": 0,
-    "date": "2025-12-17",
-    "level": 0,
-    "weekday": 3
-   },
-   {
-    "count": 0,
-    "date": "2025-12-18",
-    "level": 0,
-    "weekday": 4
-   },
-   {
-    "count": 0,
-    "date": "2025-12-19",
-    "level": 0,
-    "weekday": 5
-   },
-   {
-    "count": 0,
-    "date": "2025-12-20",
-    "level": 0,
-    "weekday": 6
-   }
-  ],
   [
    {
     "count": 0,
@@ -2508,6 +2465,14 @@
     "date": "2026-12-19",
     "level": 1,
     "weekday": 6
+   }
+  ],
+  [
+   {
+    "count": 82,
+    "date": "2026-12-20",
+    "level": 2,
+    "weekday": 0
    }
   ]
  ]
